@@ -366,13 +366,13 @@ Four from bioethics (Beauchamp, T. & Childress, J. (2019). Principles of Biomedi
 
 <div class="compact">
 
-| **Principle** | **Meaning** | **In digital health** |
+| **Principle** | **Meaning** | **In medical imaging** |
 | --- | --- | --- |
-| **Beneficence** | Do only good: Promote well-being of individuals and society | Sensor-based early warning of a depressive relapse |
-| **Nonmaleficence** | Do no harm: avoid harm and minimize risks (e.g. privacy and security) | Store daily distance instead of raw GPS traces |
-| **Autonomy** | Respect individuals' rights to make informed decisions about their lives | Participants can stop sharing watch data at any time, without penalty |
-| **Justice** | Ensure fairness in the distribution of benefits, risks, and resources | Check that the model works as well for groups under-represented in training |
-| **Explicability** | Make AI understandable and accountable | Users and clinicians can see why a "low-mood day" was mis-classified |
+| **Beneficence** | Do only good: Promote well-being of individuals and society | A brain MRI study that could enable earlier diagnosis of Alzheimer's disease |
+| **Nonmaleficence** | Do no harm: avoid harm and minimize risks (e.g. privacy and security) | Deface brain scans before sharing; avoid unnecessary radiation dose (CT, PET) |
+| **Autonomy** | Respect individuals' rights to make informed decisions about their lives | Participants choose whether they want to be told about incidental findings |
+| **Justice** | Ensure fairness in the distribution of benefits, risks, and resources | Check that the model works as well across scanners, sites, sexes and age groups |
+| **Explicability** | Make AI understandable and accountable | Radiologists can see which image regions drove an AI finding, and why it failed |
 
 </div>
 
@@ -676,14 +676,13 @@ title: "From integrity to misconduct"
 # From integrity to misconduct
 
 <div class="qrp-figure">
-  <img src="/images/integrity-misconduct-spectrum.jpg" alt="A spectrum from good research practices (green: ideal, sloppy) through questionable research practices (grey: unconscious bias, conscious bias) to fabrication, falsification and plagiarism (red). A circle marks the questionable middle.">
+  <IntegritySpectrum />
 </div>
 
-<div class="ref-bottom">Figure: René Bekkers, <a href="https://slideplayer.com/slide/7787128/" target="_blank" rel="noopener">slideplayer.com/slide/7787128</a></div>
+<div class="ref-bottom">Redrawn after René Bekkers, <a href="https://slideplayer.com/slide/7787128/" target="_blank" rel="noopener">slideplayer.com/slide/7787128</a></div>
 
 <style>
-.qrp-figure { display: flex; justify-content: center; }
-.qrp-figure img { height: 330px; width: auto; border-radius: 0; }
+.qrp-figure { display: flex; justify-content: center; height: 340px; }
 </style>
 
 ---
@@ -717,19 +716,34 @@ title: "Problems caused by researchers: 2. Statistics"
 - **Failure to understand statistics**
 - … which leads to **p-hacking**: trying multiple analyses and reporting only those that reached statistical significance
 - A huge bias towards **false positives** (irreproducibility) and consequent **publication bias** (HARKing, file drawer effect)
+- In **machine learning**, data leakage and weak validation give **over-optimistic performance** that does not hold on new data
 
 </div>
+<div class="stack">
 <div class="card stats-terms">
+
+### Classical statistics
 
 Multiple comparisons · File-drawer problem · Pseudoreplication · Significance questing · Data mining, dredging, torturing · Hypothesizing after the results are known (**HARKing**) · Data snooping · Selective outcome reporting · Silent multiplicity · Specification searching · **P-hacking**
 
 </div>
+<div class="card stats-terms">
+
+### Machine learning
+
+**Data leakage** (e.g. scans of the same subject in training and test sets, preprocessing fitted on all data) · Tuning on the **test set** · **Shortcut learning** from confounders (scanner, site) · No **external validation** · Weak **baselines** · Cherry-picked **metrics**
+
+</div>
+</div>
 </div>
 
-<div class="ref-bottom">Goodman, S. N., Fanelli, D., & Ioannidis, J. P. (2016). <a href="https://doi.org/10.1126/scitranslmed.aaf5027" target="_blank" rel="noopener">What does research reproducibility mean?</a> <em>Science Translational Medicine</em>, 8(341), 341ps12.</div>
+<div class="ref-bottom">Goodman, S. N., Fanelli, D., & Ioannidis, J. P. (2016). <a href="https://doi.org/10.1126/scitranslmed.aaf5027" target="_blank" rel="noopener">What does research reproducibility mean?</a> <em>Science Translational Medicine</em>, 8(341), 341ps12.<br>Kapoor, S., & Narayanan, A. (2023). <a href="https://doi.org/10.1016/j.patter.2023.100804" target="_blank" rel="noopener">Leakage and the reproducibility crisis in machine-learning-based science</a>. <em>Patterns</em>, 4(9), 100804.</div>
 
 <style>
-.slidev-layout .stats-terms p { line-height: 1.7; }
+.slidev-layout .stack { gap: 0.6rem; }
+.slidev-layout .stats-terms { padding: 0.6rem 0.9rem; }
+.slidev-layout .stats-terms h3 { font-size: 1rem; margin: 0 0 0.25rem; }
+.slidev-layout .stats-terms p { font-size: 0.78rem; line-height: 1.4; }
 </style>
 
 ---
@@ -742,14 +756,13 @@ title: "Problems caused by researchers: 3. Data secrecy"
 # 3. Data secrecy
 
 <div class="qrp-figure">
-  <img src="/images/data-secrecy.jpg" alt="A spectrum from gold standard research integrity (open data, open code, pre-registration, version control) through questionable research practices (p-hacking, sloppy statistics, peer review abuse, inappropriate research design, not answering to replicators, lying about authorships) to scientific misconduct (fabrication, falsification, plagiarism). A circle marks data secrecy at the border between questionable practices and misconduct.">
+  <DataSecrecySpectrum />
 </div>
 
-<div class="ref-bottom">Source: <a href="https://blogs.lse.ac.uk/impactofsocialsciences/2015/07/03/data-secrecy-bad-science-or-scientific-misconduct/" target="_blank" rel="noopener">Is withholding your data simply bad science, or should it fall under scientific misconduct?</a> (LSE Impact Blog, 2015)</div>
+<div class="ref-bottom">Redrawn after: <a href="https://blogs.lse.ac.uk/impactofsocialsciences/2015/07/03/data-secrecy-bad-science-or-scientific-misconduct/" target="_blank" rel="noopener">Is withholding your data simply bad science, or should it fall under scientific misconduct?</a> (LSE Impact Blog, 2015)</div>
 
 <style>
-.qrp-figure { display: flex; justify-content: center; }
-.qrp-figure img { height: 320px; width: auto; border-radius: 0; }
+.qrp-figure { display: flex; justify-content: center; height: 350px; }
 </style>
 
 ---
@@ -784,8 +797,8 @@ title: "Summary of QRPs and solutions"
 | **QRP** | **Solution** |
 | --- | --- |
 | **Unconscious or confirmatory bias** | Eradicate the subjectivity from methods, automate data collection and analysis, make data and methods open. For a list of biases: [catalogofbias.org](https://catalogofbias.org/biases/) |
-| **Methodological (statistical) issues** | Larger N, simulated data, separate replication dataset, blind analysis with masked data, pre-registration of analysis and registered reports, more stringent statistical thresholds |
-| **Data secrecy** | Data is available or not, nothing in between. New ways of sharing personal research data in the age of GDPR |
+| **Methodological (statistical) issues** | Larger N, simulated data, separate replication dataset, blind analysis with masked data, [**pre-registration**](https://www.cos.io/initiatives/prereg) of analysis and [**registered reports**](https://www.cos.io/initiatives/registered-reports), more stringent statistical thresholds |
+| **Data secrecy** | Data is available or not, nothing in between. New ways of sharing personal research data in the age of GDPR, e.g. [PublicnEUro](https://publicneuro.eu/) |
 | **Questionable measurement practices** | More robust theory, more robust measurement, focusing on phenomena with stronger effect |
 
 </div>
