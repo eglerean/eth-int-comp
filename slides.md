@@ -212,13 +212,12 @@ Later map these answers to ALLEA/TENK: reliability, honesty, respect and account
 ---
 layout: section
 color: dark
-hexText: "E"
+hexText: "Ethics"
 class: title-middle
 ---
 
-# E. Ethics
+# Ethics
 
-Research ethics principles, and risk mitigation
 
 ---
 layout: default
@@ -357,6 +356,17 @@ title: "Research ethics, integrity and compliance: definitions"
 </style>
 
 ---
+layout: section
+color: dark
+hexText: "Research\nEthics"
+class: title-middle
+---
+
+# Research Ethics
+
+Research ethics principles, and risk mitigation
+
+---
 layout: default
 title: "Five principles: four from bioethics, one added for AI"
 ---
@@ -382,7 +392,7 @@ layout: default
 title: "Ethics review starts with listing the issues"
 ---
 
-###### E · Ethics
+###### Research Ethics
 
 # Research ethics requires pre-evaluation of risks before conducting research that can cause harm
 
@@ -422,7 +432,7 @@ This is the official list from "How to complete your ethics self-assessment" (v2
 layout: default
 ---
 
-###### E · Ethics
+###### Research Ethics
 
 # Ethical pre-review in Finland
 
@@ -461,7 +471,7 @@ layout: default
 title: "Industry research has no mandatory ethics review"
 ---
 
-###### E · Ethics
+###### Research Ethics
 
 # Industry research has no mandatory ethics review
 
