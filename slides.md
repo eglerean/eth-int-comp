@@ -23,7 +23,7 @@ class: no-footer
 hexText: "ETHICS\nINTEGRITY\nCOMPLIANCE"
 hexSeed: 7
 ---
-###### Research Ethics for Doctoral Students
+###### Research Ethics for BRIDGE-AI 
 
 # Research Ethics, Integrity, Compliance
 
